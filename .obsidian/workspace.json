@@ -14,7 +14,7 @@
               "type": "markdown",
               "state": {
                 "file": "Sin título.md",
-                "mode": "preview",
+                "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
@@ -191,8 +191,9 @@
   },
   "active": "62c8a444f3d83bfc",
   "lastOpenFiles": [
-    "README.md",
+    "standard.md",
     "Sin título.md",
+    "README.md",
     "prueba.md"
   ]
 }
