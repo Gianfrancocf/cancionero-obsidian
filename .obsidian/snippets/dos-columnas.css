@@ -1,17 +1,35 @@
-/* Aplicar 2 columnas solo cuando la pantalla esté en horizontal */
+/* Aplicar diseño flexible solo cuando la pantalla esté en horizontal */
 @media screen and (orientation: landscape) {
+  /* Preparamos el contenedor principal para flexbox */
   .markdown-rendered {
-    column-count: 2;
-    column-gap: 30px;
-    column-rule: 1px solid var(--background-modifier-border);
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 30px; /* Espacio entre columnas */
   }
 
-  /* Evitar que un bloque de acordes se corte por la mitad entre columnas */
+  /* Ajustamos los bloques de canciones y párrafos para que sean columnas */
   .markdown-rendered .block-language-chords,
   .markdown-rendered p,
   .markdown-rendered h1,
   .markdown-rendered h2,
-  .markdown-rendered h3 {
-    break-inside: avoid;
+  .markdown-rendered h3,
+  .markdown-rendered h4 {
+    flex: 0 1 calc(50% - 15px); /* Ocupan la mitad del ancho menos la mitad del gap */
+    min-width: 300px; /* Evita que se vuelvan demasiado estrechos */
+    box-sizing: border-box;
+    margin-bottom: 20px;
+    /* Eliminamos break-inside porque flexbox maneja la distribución */
+    break-inside: auto; 
+  }
+
+  /* Si solo hay UN bloque chords, que ocupe todo el ancho o se centre */
+  .markdown-rendered > .block-language-chords:only-child {
+    flex: 0 1 100%;
+    column-count: 2; /* Si es una sola canción larga, la dividimos internamente en 2 */
+    column-gap: 30px;
+    column-rule: 1px solid var(--background-modifier-border);
   }
 }
