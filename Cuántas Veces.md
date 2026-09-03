@@ -1,3 +1,6 @@
+---
+autoscroll-speed: 10
+---
 ```chords
          C           G          C 
 Cuántas veces siendo niño te rece
