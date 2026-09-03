@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "standard.md",
+                "file": "Sin título.md",
                 "mode": "preview",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "standard"
+              "title": "Sin título"
             }
           }
         ]
@@ -99,7 +99,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "standard.md",
+                "file": "Sin título.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -118,7 +118,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "standard.md",
+                "file": "Sin título.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               },
@@ -161,7 +161,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "standard.md",
+                "file": "Sin título.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
@@ -191,9 +191,9 @@
   },
   "active": "62c8a444f3d83bfc",
   "lastOpenFiles": [
+    "README.md",
     "Sin título.md",
     "standard.md",
-    "README.md",
     "prueba.md"
   ]
 }
