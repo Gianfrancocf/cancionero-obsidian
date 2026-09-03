@@ -11,7 +11,8 @@ soy feliz porque te conocí, gracias por
 amarme a mi también.
 
 C                     G7
-Yo quiero ser, Señor amado como el
+Yo quiero ser, Señor amado como
+el
 F         G7          C
 barro en manos del alfarero; toma mi
 C7      F        Fm           C

@@ -12,7 +12,7 @@ Tono Orignal: G
    Un corazón para servirte
  D7                  G          G7
    Dame un nuevo corazón, Señor
-   
+
    C                  D
    Dulce,   como la miel,
     Bm                    Em
