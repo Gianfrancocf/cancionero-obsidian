@@ -4,53 +4,39 @@
     "type": "split",
     "children": [
       {
-        "id": "9c28626849987018",
+        "id": "9a496cc5ba078ce3",
         "type": "tabs",
         "children": [
           {
-            "id": "a03a650ab287eea5",
+            "id": "52ca0aa7ddf66527",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "CANCIONES DE ENTRADA/Jesús está entre nosotros..md",
+                "file": "Cuántas Veces.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Jesús está entre nosotros."
+              "title": "Cuántas Veces"
             }
           },
           {
-            "id": "8242026b17af026d",
+            "id": "e02a3112d6c0b9bc",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Vaso Nuevo..md",
-                "mode": "preview",
+                "file": "Me enamoré de Jesús.md",
+                "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Vaso Nuevo."
-            }
-          },
-          {
-            "id": "3baaf3a6eea557b7",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Anima Christi..md",
-                "mode": "preview",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "Anima Christi."
+              "title": "Me enamoré de Jesús"
             }
           }
         ],
-        "currentTab": 2
+        "currentTab": 1
       }
     ],
     "direction": "vertical"
@@ -218,17 +204,20 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "3baaf3a6eea557b7",
+  "active": "e02a3112d6c0b9bc",
   "lastOpenFiles": [
-    "Dame un nuevo corazón Señor..md",
-    "Anima Christi..md",
+    "Cuántas Veces.md",
+    "Me enamoré de Jesús.md",
     "Vaso Nuevo..md",
+    "Anima Christi..md",
+    "Dame un nuevo corazón Señor..md",
     "CANCIONES DE ENTRADA/Jesús está entre nosotros..md",
+    "Sin título 1.base",
+    "Sin título.base",
     "standard.md",
     "CANCIONES DE ENTRADA",
     "README.md",
     "Sin título.canvas",
-    "Sin título.base",
     "conflict-files-obsidian-git.md",
     ",gitignore.md",
     "prueba.md"

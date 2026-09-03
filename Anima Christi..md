@@ -1,3 +1,6 @@
+---
+autoscroll-speed: 10
+---
 ```chords
 [CORO]
 Am   F           G       Am 

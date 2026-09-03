@@ -1,3 +1,6 @@
+---
+autoscroll-speed: 10
+---
 ```chords
 C                Am      F    G
 Gracias quiero darte por amarme,
