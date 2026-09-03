@@ -11,14 +11,10 @@
             "id": "dcc2deaf02962bda",
             "type": "leaf",
             "state": {
-              "type": "markdown",
-              "state": {
-                "file": "standard.md",
-                "mode": "preview",
-                "source": false
-              },
+              "type": "empty",
+              "state": {},
               "icon": "lucide-file",
-              "title": "standard"
+              "title": "Nueva pestaña"
             }
           }
         ]
@@ -174,8 +170,11 @@
   },
   "active": "dcc2deaf02962bda",
   "lastOpenFiles": [
-    "conflict-files-obsidian-git.md",
+    "CANCIONES DE ENTRADA/Jesús está entre nosotros..md",
     "standard.md",
+    "Dame un nuevo corazón Señor..md",
+    "CANCIONES DE ENTRADA",
+    "conflict-files-obsidian-git.md",
     "Sin título.md",
     "README.md"
   ]
