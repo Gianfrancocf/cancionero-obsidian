@@ -1,4 +1,7 @@
 {
   "baseFontSize": 18,
-  "baseFontSizeAction": true
+  "baseFontSizeAction": true,
+  "enabledCssSnippets": [
+    "dos-columnas"
+  ]
 }

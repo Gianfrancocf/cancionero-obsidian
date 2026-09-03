@@ -1,0 +1,17 @@
+/* Aplicar 2 columnas solo cuando la pantalla esté en horizontal */
+@media screen and (orientation: landscape) {
+  .markdown-rendered {
+    column-count: 2;
+    column-gap: 30px;
+    column-rule: 1px solid var(--background-modifier-border);
+  }
+
+  /* Evitar que un bloque de acordes se corte por la mitad entre columnas */
+  .markdown-rendered .block-language-chords,
+  .markdown-rendered p,
+  .markdown-rendered h1,
+  .markdown-rendered h2,
+  .markdown-rendered h3 {
+    break-inside: avoid;
+  }
+}
