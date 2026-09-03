@@ -1,6 +1,4 @@
 ```chords
-Tono Orignal: Am
---------------------------------
 [Am]Yo soy la [Dm]luz del m[Am]undo,
 [Dm]no hay tin[Am]ieblas j[E7]unto a [Am]Mí.[G7]
 Te[C]ndrán la [F]luz de la [C]vida

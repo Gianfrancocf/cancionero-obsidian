@@ -2,8 +2,6 @@
 autoscroll-speed: 10
 ---
 ```chords
-Tono Orignal: D
---------------------------------
 [D] El cielo narra [A]la gloria [Bm]de Dios,[F#m]
 [G]el firmamento an[D]uncia sus ma[Em]ravillas.[A7]
 [D]¡Alel[A]uya, [Bm]Alelu[F#m]ya,

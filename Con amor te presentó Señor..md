@@ -1,6 +1,4 @@
 ```chords
-Tono Orignal: C
---------------------------------
 [C]Con amor te presento Señor
 [G]Lo mejor de mi vida[Am],
 [C]Te presento Señor mi amista[C]d,

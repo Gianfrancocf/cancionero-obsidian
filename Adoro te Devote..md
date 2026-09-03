@@ -1,6 +1,4 @@
 ```chords
-Tono Orignal: C
---------------------------------
 [C]Adoro te devote, l[F]atens [G]Deitas[C]
 [Am]Quae sub his fi[Em]guris v[F]ere l[G]atitas[C]
 [G]Tibi se cor m[Em]eum t[F]otum subii[G]cit

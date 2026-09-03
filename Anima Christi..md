@@ -1,6 +1,4 @@
 ```chords
-Tono Orignal: Am
---------------------------------
 [CORO]
 Am   F           G       Am 
 Anima Christi, sanctifica me

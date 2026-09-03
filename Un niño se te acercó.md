@@ -1,6 +1,4 @@
 ```chords
-Tono Orignal: A
---------------------------------
      A              E               F#m 
 Un niño se te acercó, aquella tarde,
      D               E                A    A7 

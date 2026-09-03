@@ -1,6 +1,4 @@
 ```chords
-Tono Orignal: Em
---------------------------------
 [Em]¡Oh Buen Jes[C]ús! yo c[Am]reo firme[B7]mente
 [Em]que por mi bi[C]en es[Am]tás en el al[B7]tar,
 [Am]que das tu c[D]uerpo y [G]sangre junta[Em]mente

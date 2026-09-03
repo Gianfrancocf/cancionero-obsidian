@@ -1,6 +1,4 @@
 ```chords
-Tono Orignal: Bm
---------------------------------
 [Bm]/Dueño de mi vida, [D]vida de mi amor;
 [Bm]ábreme la herid[A]a de tu [G]co[F#]razó[Bm]n/.
 [D]Corazón divino, d[G]ulce cual la [D]miel

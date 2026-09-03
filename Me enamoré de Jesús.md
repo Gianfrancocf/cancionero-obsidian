@@ -5,8 +5,7 @@ autoscroll-speed: 10
 Letra y música: Marco Antonio Espín/ Madrigal’s
 Balada 4 tiempos
 INTRO (Bm – A -D – F# -B) x 2 (Punteo con melodía igual que el coro)
-Tono Orignal: Bm
---------------------------------
+
 Bm                                Em
 Me enamoré de Jesús y de su vida perfecta
                F#                      Bm

@@ -1,6 +1,4 @@
 ```chords
-Tono Orignal: C
---------------------------------
 [C]Te ofrecemos[G] este nuevo[C] dí[F]a[-],[G]
 [C]y el deseo [F]inmenso de[G] vivir.
 [F]Acéptalos,[C] Señor,
