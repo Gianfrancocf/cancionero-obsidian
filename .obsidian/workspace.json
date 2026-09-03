@@ -4,17 +4,21 @@
     "type": "split",
     "children": [
       {
-        "id": "b2dfabc40c9333d8",
+        "id": "06bc41492f277db7",
         "type": "tabs",
         "children": [
           {
-            "id": "e5ecb37922ff9b45",
+            "id": "c41168afb9c49a09",
             "type": "leaf",
             "state": {
-              "type": "empty",
-              "state": {},
+              "type": "markdown",
+              "state": {
+                "file": "Duño de mi vida.md",
+                "mode": "preview",
+                "source": false
+              },
               "icon": "lucide-file",
-              "title": "Nueva pestaña"
+              "title": "Duño de mi vida"
             }
           }
         ]
@@ -185,8 +189,12 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "e5ecb37922ff9b45",
+  "active": "c41168afb9c49a09",
   "lastOpenFiles": [
+    "Duño de mi vida.md",
+    "Salmo de la creación..md",
+    "Con amor te presentó Señor..md",
+    "Te ofrecemos este nuevo dia..md",
     "Un niño se te acercó.md",
     "Me enamoré de Jesús.md",
     "Vaso Nuevo..md",
