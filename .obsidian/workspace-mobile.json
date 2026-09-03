@@ -11,10 +11,14 @@
             "id": "dcc2deaf02962bda",
             "type": "leaf",
             "state": {
-              "type": "empty",
-              "state": {},
+              "type": "markdown",
+              "state": {
+                "file": "Dame un nuevo corazón Señor..md",
+                "mode": "preview",
+                "source": false
+              },
               "icon": "lucide-file",
-              "title": "Nueva pestaña"
+              "title": "Dame un nuevo corazón Señor."
             }
           }
         ]
@@ -113,7 +117,7 @@
         "state": {
           "type": "backlink",
           "state": {
-            "file": "standard.md",
+            "file": "Dame un nuevo corazón Señor..md",
             "collapseAll": false,
             "extraContext": false,
             "sortOrder": "alphabetical",
