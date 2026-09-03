@@ -4,19 +4,14 @@ autoscroll-speed: 10
 ```chords
     G                 Am        D7
    Dame un nuevo corazón, Señor
-
  D7                    G    Em
    Un corazón para adorarte
-
  Em                  Am     D7
    Un corazón para servirte
-
  D7                  G          G7
    Dame un nuevo corazón, Señor
-
    C                  D
    Dulce,   como la miel,
-
     Bm                    Em
    Limpio    como el cristal
 
