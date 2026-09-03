@@ -1,4 +1,6 @@
 ```chords
+Tono Orignal: A
+--------------------------------
 [A]Por tu oceano a[F#m]zul y [D]las aguas del [E]mar
 por todo contin[F#m]ente y los [D]rios que [E]van,
 [F#m]por el fuego que [D]dice,[F#m]como arbusto ardi[D]ente

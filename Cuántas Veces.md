@@ -2,6 +2,8 @@
 autoscroll-speed: 10
 ---
 ```chords
+Tono Orignal: C
+--------------------------------
          C           G          C 
 Cuántas veces siendo niño te rece
         Em          F           G7
