@@ -1,3 +1,6 @@
+---
+autoscroll-speed: 10
+---
 ```chords
     G                 Am        D7
    Dame un nuevo corazón, Señor
