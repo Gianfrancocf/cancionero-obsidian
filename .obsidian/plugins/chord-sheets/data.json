@@ -1,0 +1,21 @@
+{
+  "showChordOverview": "always",
+  "showChordDiagramsOnHover": "always",
+  "showTransposeControl": true,
+  "showEnharmonicToggleControl": false,
+  "showInstrumentControl": true,
+  "debug": false,
+  "defaultInstrument": "guitar",
+  "diagramWidth": 100,
+  "autoscrollDefaultSpeed": 15,
+  "showAutoscrollButton": "chord-blocks",
+  "blockLanguageSpecifier": "chords",
+  "alwaysSaveAutoscrollSpeedToFrontmatter": false,
+  "chordLineMarker": "%c",
+  "textLineMarker": "%t",
+  "highlightChords": true,
+  "highlightSectionHeaders": true,
+  "highlightRhythmMarkers": true,
+  "displayInlineChordsOverLyrics": true,
+  "showLineMarkersInReadingMode": false
+}
