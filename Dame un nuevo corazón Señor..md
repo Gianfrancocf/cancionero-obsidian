@@ -4,29 +4,29 @@ autoscroll-speed: 10
 ```chords
 Tono Orignal: G
 --------------------------------
-    G                 Am        D7
+    E                 F#m        B7
    Dame un nuevo corazón, Señor
- D7                    G    Em
+ B7                    E    C#m
    Un corazón para adorarte
- Em                  Am     D7
+ C#m                  F#m     B7
    Un corazón para servirte
- D7                  G          G7
+ B7                  E          E7
    Dame un nuevo corazón, Señor
 
-   C                  D
+   A                  B
    Dulce,   como la miel,
-    Bm                    Em
+    G#m                    C#m
    Limpio    como el cristal
-   Am               D7
+   F#m               B7
    Un corazón   que sea
-                   G          G7
+                   E          E7
     como el tuyo Seño..ooor
-   C                  D
+   A                  B
    Dulce,   como la miel,
-    Bm                    Em
+    G#m                    C#m
    Limpio    como el cristal
-   Am               D7
+   F#m               B7
    Un corazón   que sea
-                          G
+                          E
     como el tuyo Seño..ooor
 ```

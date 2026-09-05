@@ -5,30 +5,32 @@ autoscroll-speed: 10
 Letra y música: Marco Antonio Espín/ Madrigal’s
 Balada 4 tiempos
 INTRO (Bm – A -D – F# -B) x 2 (Punteo con melodía igual que el coro)
-Tono Orignal: Bm
+Tono Orignal: Bm (en En el B es D)
 --------------------------------
-Bm                                Em
+Am                           A7     Dm
 Me enamoré de Jesús y de su vida perfecta
-               F#                      Bm
+        E7      E   F                  Am
 me enamoré de Jesús y de su eterna palabra
-Bm                                         Em
+Am       E7                           Dm
 Me enamoré de Jesús cuando a los hombres hablaba
-                F#                        Bm
+                E                        Am
 me enamoré de Jesús cuando a la gente curaba
-          A                                D
+          G                                C
 [CORO]
 (ME ENAMORÉ DE SUS MANOS DE SU VOZ DE SU MIRADA
-                              F#
+        Am                     E E7
 DE LAS VECES QUE A MI VIDA ÉL HABLABA
-                                 Bm
+                                 Am
 DE LAS VECES QUE SU AMOR ME DEMOSTRABA) x 2
-Bm                                       Em
+Am                            A           Dm
 Me enamoré de Jesús cuando a la virgen miraba
 
-               F#                   Bm
+        E                            Am
 me enamoré de Jesús como el pan verdadero
-Bm                                           Em
-me enamoré de Jesús como el que está siempre vivo
-                F#                         Bm
+Am                                       
+me enamoré de Jesús como el que está siempre 
+Dm
+vivo
+                E                         Am
 me enamoré de Jesús como el que al fin volverá **[CORO] x2**
 ```

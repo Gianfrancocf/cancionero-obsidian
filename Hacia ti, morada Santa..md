@@ -1,4 +1,4 @@
-```chords
+```chords-guitar
 Tono Orignal: Em
 --------------------------------
 Hacia [Em]ti morada S[B7]anta,
