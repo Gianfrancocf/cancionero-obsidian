@@ -7,30 +7,19 @@ Balada 4 tiempos
 INTRO (Bm – A -D – F# -B) x 2 (Punteo con melodía igual que el coro)
 Tono Orignal: Bm (en En el B es D)
 --------------------------------
-Am                           A7     Dm
-Me enamoré de Jesús y de su vida perfecta
-        E7      E   F                  Am
-me enamoré de Jesús y de su eterna palabra
-Am       E7                           Dm
-Me enamoré de Jesús cuando a los hombres hablaba
-                E                        Am
-me enamoré de Jesús cuando a la gente curaba
-          G                                C
-[CORO]
-(ME ENAMORÉ DE SUS MANOS DE SU VOZ DE SU MIRADA
-        Am                     E E7
-DE LAS VECES QUE A MI VIDA ÉL HABLABA
-                                 Am
-DE LAS VECES QUE SU AMOR ME DEMOSTRABA) x 2
-Am                            A           Dm
-Me enamoré de Jesús cuando a la virgen miraba
+[Am]Me enamoré de Jesús y de su v[A7]ida per[Dm]fecta
+me enamo[E7]ré de Je[E]sús [F]y de su eterna pala[Am]bra
+[Am]Me enamor[E7]é de Jesús cuando a los hombr[Dm]es hablaba
+me enamoré de Je[E]sús cuando a la gente cur[Am]aba
 
-        E                            Am
-me enamoré de Jesús como el pan verdadero
-Am                                       
-me enamoré de Jesús como el que está siempre 
-Dm
-vivo
-                E                         Am
-me enamoré de Jesús como el que al fin volverá **[CORO] x2**
+[CORO]
+(ME ENAMOR[G]É DE SUS MANOS DE SU VOZ DE SU MIRA[C]DA
+DE LAS V[Am]ECES QUE A MI VIDA ÉL H[E]AB[E7]LABA
+DE LAS VECES QUE SU AMOR ME DEMOS[Am]TRABA) x 2
+
+[Am]Me enamoré de Jesús cuando a l[A]a virgen mir[Dm]aba
+me enamo[E]ré de Jesús como el pan verda[Am]dero
+[Am]me enamoré de Jesús como el que está siempre [Dm]vivo
+me enamoré de Je[E]sús como el que al fin vol[Am]verá **[CORO] x2**
+
 ```
