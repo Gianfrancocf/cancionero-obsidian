@@ -20,8 +20,23 @@
               "icon": "lucide-file",
               "title": "Gloria solemne"
             }
+          },
+          {
+            "id": "d7c375016fbb7e50",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Santo Italian.md",
+                "mode": "preview",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Santo Italian"
+            }
           }
-        ]
+        ],
+        "currentTab": 1
       }
     ],
     "direction": "vertical"
@@ -189,8 +204,10 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "9907ade2ff470370",
+  "active": "d7c375016fbb7e50",
   "lastOpenFiles": [
+    "Salmo de la creación..md",
+    "Santo Italian.md",
     "Gloria solemne.md",
     "Busca primero.md",
     "Como lo hizo María..md",
@@ -206,7 +223,6 @@
     "Dame un nuevo corazón Señor..md",
     "Duño de mi vida.md",
     "El Cielo narra la Gloria de Dios..md",
-    "Salmo de la creación..md",
     "Te ofrecemos este nuevo dia..md",
     "Un niño se te acercó.md",
     "conflict-files-obsidian-git.md",
