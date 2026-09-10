@@ -1,4 +1,6 @@
 ```chords
+Tono Orignal: E
+--------------------------------
 [D]No sólo el vino y el [A]pan, te venimos a ofre[D]cer,
 queremos darte algo [A]más: Te entregamos nuestro [D]ser.
 
