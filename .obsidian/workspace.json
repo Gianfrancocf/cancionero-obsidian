@@ -55,12 +55,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Como lo hizo María..md",
+                "file": "Santo Italiano..md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Como lo hizo María."
+              "title": "Santo Italiano."
             }
           }
         ],
@@ -234,8 +234,8 @@
   },
   "active": "20bb44577c405b87",
   "lastOpenFiles": [
-    "Santo Italiano..md",
     "Santo vals..md",
+    "Santo Italiano..md",
     "Como lo hizo María..md",
     "Hemos entregado..md",
     "Adoro te Devote..md",
