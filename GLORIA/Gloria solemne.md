@@ -1,4 +1,6 @@
 ```chords
+Tono Orignal: C
+--------------------------------
 Coro//
 [C]Gloria a Di[F]os en[G] el ci[C]elo
 [F]y en la[C] tierra p[F]az a los hombres
