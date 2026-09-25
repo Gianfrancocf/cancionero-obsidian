@@ -1,8 +1,9 @@
 ```chords
-[D]Busca pr[A]imero el R[Bm]eino de[F#m] Dios
-[G]Y su just[D]icia di[A]vina,
-[D]Y por añ[A]adidura lo [Bm]demas se te[F#m] dara
-[G]Aalel[D]u, A[A]leluu[D]ya...
+yo: A 
+[A]Busca pr[E]imero el R[F#m]eino de[C#m] Dios
+[D]Y su just[A]icia di[E]vina,
+[A]Y por añ[E]adidura lo [F#m]demas se te[C#m] dara
+[D]Aalel[A]u, A[E]leluu[A]ya...
 (los mismos acordes)
 
 No solo de pan dice Dios que viviras
