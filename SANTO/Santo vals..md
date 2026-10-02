@@ -1,22 +1,22 @@
 ```chords
 Tono Orignal: Am
 --------------------------------
-[Fm][C7][Fm]
-[Fm]Santo, s[C7]anto, san[Fm]to,
-C7 Fm (E7)
+[Am][E7][Am]
+[Am]Santo, s[E7]anto, san[Am]to,
+E7 Am (E7)
 Santo es el señor.
 Santo, santo, santo,
 Santo es el señor.
 
-[Fm]Llenos está[F7]n los cielos,[A#m]
-Y la tie[D#7]rra de su gloria,[G#]
-[Fm]Llenos está[F7]n los cielos,[A#m]
-Y la ti[C7]erra de su gloria.[Fm]
+[Am]Llenos está[A7]n los cielos,[Dm]
+Y la tie[G7]rra de su gloria,[C]
+[Am]Llenos está[A7]n los cielos,[Dm]
+Y la ti[E7]erra de su gloria.[Am]
 
-HOSS[A#m]ANA, HOSSANA,[Fm]
-HOSSAN[C7]A EN EL CIELO.[Fm]
-HOSSAN[A#m]A, HOSSANA,[Fm]
-HOSSAN[C7]A EN EL CIELO.[Fm]
+HOSS[Dm]ANA, HOSSANA,[Am]
+HOSSAN[E7]A EN EL CIELO.[Am]
+HOSSAN[Dm]A, HOSSANA,[Am]
+HOSSAN[E7]A EN EL CIELO.[Am]
 
 Bendito es el que viene,
 en el nombre del Señor.

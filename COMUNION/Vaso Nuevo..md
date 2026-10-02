@@ -1,31 +1,19 @@
 ```chords
 Tono Orignal: C
 --------------------------------
-A                F#m      D    E
-Gracias quiero darte por amarme,
- D               E          A
-gracias quiero darte yo a ti Señor. Hoy
-      A7    D         Dm      A
-soy feliz porque te conocí, gracias por
-  E7           A
-amarme a mi también.
+[C]Gracias quiero da[Am]rte por [F]amarm[G]e,
+g[F]racias quiero da[G]rte yo a ti[C] Señor. Hoy
+soy fe[C7]liz po[F]rque te co[Fm]nocí, gr[C]acias por
+am[G7]arme a mi tam[C]bién.
 
-A                     E7
-Yo quiero ser, Señor amado como
+[C]Yo quiero ser, Señor a[G7]mado como
 el
-D         E7          A
-barro en manos del alfarero; toma mi
-A7      D        Dm           A
-vida, hazla de nuevo. Yo quiero ser
-E7        A
-un vaso nuevo.
+[F]barro en m[G7]anos del alf[C]arero; toma mi
+[C7]vida, ha[F]zla de nu[Fm]evo. Yo quier[C]o ser
+[G7]un vaso nu[C]evo.
 
-A     F#m        D  E7 D         E7
-Te conocí y te amé,   te pedí perdón y
-       A                  A7
-me escuchaste. Si te ofendí,
-   D        Dm          A     E7
-perdóname Señor pues te amo y nunca
-         A
-te olvidaré.
+[C]Te con[Am]ocí y te a[F]mé,[G7]   [F]te pedí pe[G7]rdón y
+me escu[C]chaste. Si te ofend[C7]í,
+per[F]dóname Se[Fm]ñor pues te [C]amo y [G7]nunca
+te olvida[C]ré.
 ```

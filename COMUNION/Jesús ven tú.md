@@ -1,4 +1,6 @@
 ```chords
+Tono Orignal: E
+--------------------------------
 [E]Pan y vino son tu [C#m]rostro q hoy [F#m]volvemos a [B]tocar
 [E]Tu mirada q cura[C#m]ba de nuevo no[F#m]s sanará[B]
 No[A] merezco que [C#m]tú vengas a mi[F#m] pobre[B]za tocar
