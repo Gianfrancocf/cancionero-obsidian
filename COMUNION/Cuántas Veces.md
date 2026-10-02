@@ -4,15 +4,23 @@ autoscroll-speed: 10
 ```chords
 Tono Orignal: C
 --------------------------------
-Cuántas v[C]eces siendo [G]niño te rec[C]e
-Con mis [Em]besos te dec[F]ía que te am[G7]aba
-Poco a p[F]oco, con el t[G]iempo, alej[C]ándome de [Am]Ti
-Por caminos que se al[G]ejan me per[C]dí (2-1)
+         C           G          C 
+Cuántas veces siendo niño te rece
+        Em          F           G7
+Con mis besos te decía que te amaba
+        F            G          C         Am
+Poco a poco, con el tiempo, alejándome de Ti
+                     G          C
+Por caminos que se alejan me perdí (2-1)
 
-Hoy he v[G7]uelto, Madre a record[C]ar
-cuántas c[G7]osas dije ante tu alt[C]ar,
-y al rez[F]arte puedo comprend[C]er
-que una M[F]adre no se c[G7]ansa de esper[C]ar
+        G7                   C
+Hoy he vuelto, Madre a recordar
+         G7                   C
+cuántas cosas dije ante tu altar,
+        F                  C
+y al rezarte puedo comprender
+         F           G7           C
+que una Madre no se cansa de esperar
 
 Al regreso me encendías una luz
 Sonriendo desde lejos me esperabas
@@ -21,8 +29,7 @@ Y tu abrazo en mi alegría de volver
 
 Aunque el hijo se alejara del hogar
 una madre siempre espera su regreso
-que el regalo más hermoso
+que el regalo más hermoso 
 que a los hijos da el Señor
 es su madre y el milagro de su amor...
-
 ```
