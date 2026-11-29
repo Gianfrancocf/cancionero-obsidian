@@ -1,21 +1,21 @@
 ```chords
-Reu[G]nidos en el [C]nombre del S[G]eñor,
-que nos [C]ha congre[A7]gado ante su a[D]ltar,
-/ cele[Am]bremos el mis[D7]terio de la [G]fe,   [Em]
-bajo el s[C6]igno del a[D7]mor y la uni[G]dad./
+Reu[A]nidos en el [D]nombre del S[A]eñor,
+que nos [D]ha congre[B7]gado ante su a[E]ltar,
+/ cele[Bm]bremos el mis[E7]terio de la [A]fe,   [F#m]
+bajo el s[D6]igno del a[E7]mor y la uni[A]dad./
 
 
-1. Tú, Se[G]ñor, da sen[D]tido a nuestra [G]vida,
-tu pre[Em]sencia nos a[A7]yuda a cami[D]nar,
-tu Pa[G]labra es f[B7]uente de agua [Em]viva,
-que no[C]sotros, sedi[Am]entos,
-a tu [Bm]mesa v[C6]enimo[D7]s a bu[G]scar.
+1. Tú, Se[A]ñor, da sen[E]tido a nuestra [A]vida,
+tu pre[F#m]sencia nos a[B7]yuda a cami[E]nar,
+tu Pa[A]labra es f[C#7]uente de agua [F#m]viva,
+que no[D]sotros, sedi[Bm]entos,
+a tu [C#m]mesa v[D6]enimo[E7]s a bu[A]scar.
 
 
-2. Pu[G]rifica con tu g[C]racia nuestras m[G]anos,
-ilu[Em]mina nuestra [A7]mente con tu l[D]uz,
-y la [G]fe se fort[B7]alezca en tu P[Em]alabra,
-y tu Cu[C]erpo, to[Am]mado en ali[Bm]mento,
-nos t[C6]raiga[D7] la sa[G]lud.
+2. Pu[A]rifica con tu g[D]racia nuestras m[A]anos,
+ilu[F#m]mina nuestra [B7]mente con tu l[E]uz,
+y la [A]fe se fort[C#7]alezca en tu P[F#m]alabra,
+y tu Cu[D]erpo, to[Bm]mado en ali[C#m]mento,
+nos t[D6]raiga[E7] la sa[A]lud.
 
 ```
