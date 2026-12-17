@@ -3,5 +3,6 @@
   "baseFontSizeAction": true,
   "enabledCssSnippets": [
     "dos-columnas"
-  ]
+  ],
+  "showRibbon": true
 }

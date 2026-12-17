@@ -1,13 +1,13 @@
 ```chords
 Tono Orignal: D
 --------------------------------
-[C]No sólo el vino y el [G]pan, te venimos a ofre[C]cer,
-queremos darte algo [G]más: Te entregamos nuestro [C]ser.
+[E]No sólo el vino y el [B]pan, te venimos a ofre[E]cer,
+queremos darte algo [B]más: Te entregamos nuestro [E]ser.
 
 Coro:
-/ [E]Como lo h[Am]izo Ma[E]ría que tu mensaje escuc[Am]hó,
-[F]y dijo un [G]si genero[C]so, [F]para ace[G]ptar su misi[C]ón. /
+/ [G#]Como lo h[C#m]izo Ma[G#]ría que tu mensaje escuc[C#m]hó,
+[A]y dijo un [B]si genero[E]so, [A]para ace[B]ptar su misi[E]ón. /
 
-[C]hoy quedan sobre este a[G]ltar, nuestras vidas oh señ[C]or
-[C]has que sepamos lu[G]char, para conservar tu am[C]or.
+[E]hoy quedan sobre este a[B]ltar, nuestras vidas oh señ[E]or
+[E]has que sepamos lu[B]char, para conservar tu am[E]or.
 ```
